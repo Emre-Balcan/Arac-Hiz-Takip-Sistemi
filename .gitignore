@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+
+# Sanal ortamlar
+venv/
+.venv/
+env/
+
+# YOLO model dosyaları
+*.pt
+*.onnx
+*.engine
+
+# Giriş ve sonuç videoları
+input/*.mp4
+input/*.avi
+input/*.mov
+output/*.mp4
+output/*.avi
+output/*.mov
+
+# Geçici dosyalar
+*.tmp
+*.log
+
+# Editör ayarları
+.vscode/
+.idea/
+
+# İşletim sistemi dosyaları
+Thumbs.db
+.DS_Store
